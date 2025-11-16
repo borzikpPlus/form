@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.header-gradient {
+    height: 60px;
+    background: linear-gradient(to right, #ff6b9d, #c44569);
+}
+
+.main-title {
+    font-size: 4rem;
+    font-weight: 300;
+    padding: 40px 50px 30px;
+    letter-spacing: -2px;
+}
+
+.section {
+    padding: 30px 50px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.form-row {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.form-row .form-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* Letter boxes for name */
+.letter-boxes {
+    display: flex;
+    gap: 3px;
+    margin-bottom: 5px;
+}
+
+.letter-box {
+    width: 30px;
+    height: 35px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    padding: 5px;
+}
+
+.letter-box:focus {
+    outline: none;
+    border-color: #666;
+}
+
+/* Text inputs */
+.text-input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    width: 100%;
+    max-width: 350px;
+}
+
+.text-input.full {
+    max-width: 100%;
+}
+
+.text-input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+/* Date inputs */
+.date-input {
+    width: 50px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Radio buttons */
+.radio-label {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 20px;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.radio-label input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* Textarea */
+.textarea-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    font-family: inherit;
+    resize: vertical;
+}
+
+.textarea-input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+/* Note text */
+.note {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Plan selection grid */
+.plan-selection-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid #ccc;
+    margin: 30px 0;
+}
+
+.plan-column {
+    border-right: 1px solid #ccc;
+    padding: 15px;
+}
+
+.plan-column:last-child {
+    border-right: none;
+}
+
+.plan-header {
+    margin-bottom: 15px;
+}
+
+.plan-header label:first-child {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.plan-choice {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Plan boxes */
+.plans-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.plan-box {
+    padding: 25px;
+    border-radius: 5px;
+}
+
+.plan-a {
+    background-color: #d3d3d3;
+}
+
+.plan-b {
+    background-color: #e8e8e8;
+}
+
+.plan-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.join-now {
+    color: #c44569;
+    font-weight: 700;
+}
+
+.plan-details p {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    line-height: 1.5;
+}
+
+/* Dollar sign */
+.dollar-sign {
+    font-size: 1.1rem;
+    margin-right: 5px;
+    font-weight: 600;
+}
+
+.inline-input {
+    display: inline-block;
+    width: auto;
+    min-width: 300px;
+}
+
+/* Footer section */
+.footer-section {
+    background-color: #d3d3d3;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.terms {
+    flex: 1;
+}
+
+.terms p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.signature-area {
+    flex: 1;
+}
+
+.signature-box {
+    width: 100%;
+    height: 60px;
+    background: white;
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.signature-placeholder {
+    font-size: 1.5rem;
+    color: #999;
+    font-style: italic;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+        padding: 30px 30px 20px;
+    }
+
+    .section {
+        padding: 20px 30px;
+    }
+
+    .letter-boxes {
+        flex-wrap: wrap;
+    }
+
+    .letter-box {
+        width: 25px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .plan-selection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-column {
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .plan-column:last-child {
+        border-bottom: none;
+    }
+
+    .plans-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-section {
+        flex-direction: column;
+        padding: 20px 30px;
+    }
+
+    .text-input,
+    .inline-input {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .letter-box {
+        width: 20px;
+        height: 25px;
+        font-size: 0.8rem;
+        padding: 2px;
+    }
+}
